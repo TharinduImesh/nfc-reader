@@ -3,3 +3,5 @@ default.properties
 bin/
 gen/
 *.DS_Store
+config.bat
+node_modules
